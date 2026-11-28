@@ -1,4 +1,4 @@
 # gadget-studios.github.io
-Official Webpage
+This is our logo (Designed by Stenoip Company)
 
 ![Alt text](gadget-studios-logo.png)
