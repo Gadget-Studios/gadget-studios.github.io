@@ -3,29 +3,74 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,750&amp;display=swap" rel="stylesheet">
     <title>Gadget Studios</title>
     <style>
-        .navbar {
-            display: inline-block;
-            margin: 20px;
+        body {
+            background-color: rgb(173, 238, 238);
+            margin: 0;
+            font-family: Roboto, sans-serif;
         }
-        .navbar a {
-            background-color: blue;
-            color: white;
-            padding: 20px 30px;
-            text-decoration: none;
-            display: inline-block;
+        
+        #sidebar {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        width: 130px;
+        background-color: #f1f1f1;
+        position: fixed;
+        height: 100%;
+        overflow: auto;
         }
 
-        .navbar a:hover {
-            background-color: darkblue;
+        #sidebar li a {
+        display: block;
+        color: black;
+        padding: 8px 16px;
+        text-decoration: none;
+        }
+
+        #sidebar li a.active {
+        background-color: #04AA6D;
+        color: white;
+        }
+
+        #sidebar li a:hover:not(.active) {
+        background-color: #555555;
+        color: white;
+        }
+
+        header {
+            background-color: #00ccff;
+            padding: 10px;
+            font-size: 15px;
+            color: black;
+            margin: 0;
+        }
+
+        main {
+            margin-left: 130px;
+            padding: 0;
+            height: 100vh;
+
         }
     </style>
 </head>
-<body style="background-color:azure">
-    <h1>Welcome to Gadget Studios!</h1>
-    <div class="navbar">
-        <a href="https://gadget-studios.github.io/shortcut-hub.github.io/">Shortcut Hub</a>
-    </div>
+<body>
+   
+    <ul id="sidebar">
+        <li><a class="active" href="https://gadget-studios.github.io/shortcut-hub.github.io/">Shortcut Hub</a></li>
+        <li><a href="https://github.com/Gadget-Studios/Unnamed-Search-Engine">Unnamed Search Engine Repo</a></li>
+    </ul>
+
+    <main>
+  <header>Gadget studios</header>
+
+  <p></p>
+    </main>
+
+    
+    
 </body>
 </html>
