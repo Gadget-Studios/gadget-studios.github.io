@@ -14,31 +14,33 @@
         }
         
         #sidebar {
-        list-style-type: none;
-        margin: 0;
-        padding: 0;
-        width: 130px;
-        background-color: #f1f1f1;
-        position: fixed;
-        height: 100%;
-        overflow: auto;
+          list-style-type: none;
+          margin: 0;
+          padding: 0;
+          width: 130px;
+          background-color: #f1f1f1;
+          position: fixed;
+          height: 100%;
+          overflow: auto;
+          border-right: 1px solid black;
         }
 
         #sidebar li a {
-        display: block;
-        color: black;
-        padding: 8px 16px;
-        text-decoration: none;
+          display: block;
+          color: black;
+          padding: 8px 16px;
+          text-decoration: none;
+          border-bottom: 1px dotted black;
         }
 
         #sidebar li a.active {
-        background-color: #04AA6D;
-        color: white;
+          background-color: #04AA6D;
+          color: white;
         }
 
         #sidebar li a:hover:not(.active) {
-        background-color: #555555;
-        color: white;
+          background-color: #555555;
+          color: white;
         }
 
         header {
@@ -47,28 +49,46 @@
             font-size: 15px;
             color: black;
             margin: 0;
+          	font-size: 30px;
+          	position: sticky;
         }
+      
 
         main {
-            margin-left: 130px;
+            margin-left: 150px;
             padding: 0;
             height: 100vh;
 
         }
+      
+      	main h1 {
+            text-align: center;
+
+        }
+      
+      
+      
+      .subtitle {
+        text-align: center;
+      }
     </style>
 </head>
 <body>
    
-    <ul id="sidebar">
+    
+
+    
+  <header>Gadget studios</header>
+      <ul id="sidebar">
         <li><a class="active" href="https://gadget-studios.github.io/shortcut-hub.github.io/">Shortcut Hub</a></li>
         <li><a href="https://github.com/Gadget-Studios/Unnamed-Search-Engine">Unnamed Search Engine Repo</a></li>
     </ul>
-
-    <main>
-  <header>Gadget studios</header>
-
-  <p></p>
-    </main>
+	<main>
+  		<h1>Welcome to Gadget Studios</h1>
+      		<p class="subtitle">Founded by <strong>Joethebeast-coder</strong> and <strong>Stenoip Company</strong> </p>
+  	</main>
+  
+    
 
     
     
